@@ -76,3 +76,10 @@ body.menu-open .menu-toggle span:nth-child(3){transform:translateY(-5.5px) rotat
 .portrait-track .portrait-frame:first-child img{object-fit:cover!important;object-position:center 50%!important;transform:none!important}
 .hero-visual{max-width:700px!important;width:100%!important}
 @media(max-width:850px){.hero-visual{width:calc(100% + 14vw)!important;max-width:none!important;margin-left:-7vw;margin-right:-7vw}}
+.portrait-track .portrait-frame:first-child img{object-position:center 72%!important;transform:none!important}
+.portrait-track .portrait-frame:first-child img{object-fit:cover!important;object-position:center bottom!important;transform:scale(1.18)!important;transform-origin:center bottom!important}
+.portrait-track .portrait-frame:first-child img{object-fit:cover!important;object-position:center 64%!important;transform:scale(1.06)!important;transform-origin:center center!important}
+.portrait-track .portrait-frame:first-child img{object-fit:cover!important;object-position:center 67%!important;transform:scale(1.08)!important;transform-origin:center center!important}
+.portrait-carousel{aspect-ratio:1.16/1!important}
+.portrait-track .portrait-frame:first-child img{object-fit:cover!important;object-position:center 50%!important;transform:none!important}
+.portrait-track .portrait-frame:first-child img{object-position:center 62%!important;transform:none!important}
