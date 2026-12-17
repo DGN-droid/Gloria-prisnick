@@ -46,3 +46,9 @@ body.menu-open .menu-toggle span:nth-child(3){transform:translateY(-5.5px) rotat
 .writing-card em{font-size:14px;font-style:normal;max-width:400px}
 .writing-card>b{font-family:var(--serif);font-size:24px;font-weight:400}
 @media(max-width:850px){.writing-links{margin-top:2rem}.writing-card strong{font-size:24px}.writing-card em{font-size:13px}}
+.between-intro{font-family:var(--serif);font-size:clamp(1.45rem,2.5vw,2.2rem);line-height:1.2;max-width:560px}
+.between .writing-links{grid-column:1 / -1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;max-width:none;margin-top:0}
+.between .writing-card{border:1px solid var(--line);padding:1.5rem;min-height:170px;background:rgba(247,242,235,.28);transition:background .2s,transform .2s,color .2s}
+.between .writing-card:last-child{border:1px solid var(--line)}
+.between .writing-card:hover{background:var(--orange);color:var(--ink);transform:translateY(-4px)}
+@media(max-width:850px){.between .writing-links{grid-template-columns:1fr;gap:1rem}.between .writing-card{min-height:145px}}
