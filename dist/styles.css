@@ -52,3 +52,27 @@ body.menu-open .menu-toggle span:nth-child(3){transform:translateY(-5.5px) rotat
 .between .writing-card:last-child{border:1px solid var(--line)}
 .between .writing-card:hover{background:var(--orange);color:var(--ink);transform:translateY(-4px)}
 @media(max-width:850px){.between .writing-links{grid-template-columns:1fr;gap:1rem}.between .writing-card{min-height:145px}}
+.hero-visual{width:100%}
+.portrait-carousel{display:grid;width:100%;height:auto;aspect-ratio:1/1;min-height:1px}
+.portrait-carousel .portrait-frame{position:relative;inset:auto;grid-area:1 / 1;width:100%;height:100%;min-height:0}
+.hero-visual{width:100%!important}
+.portrait-carousel{display:grid!important;width:100%!important;height:auto!important;aspect-ratio:1/1!important;min-height:1px!important}
+.portrait-carousel .portrait-frame{position:relative!important;inset:auto!important;grid-area:1 / 1!important;width:100%!important;height:100%!important;min-height:0!important}
+.portrait-carousel{overflow:hidden!important}
+.portrait-track{display:flex;width:100%;height:100%;transition:transform .8s cubic-bezier(.22,.61,.36,1);will-change:transform}
+.portrait-carousel .portrait-track .portrait-frame{position:relative!important;inset:auto!important;grid-area:auto!important;flex:0 0 100%;width:100%!important;height:100%!important;opacity:1!important;visibility:visible!important;transform:none!important}
+.portrait-carousel .portrait-frame img{object-position:center 47%!important}
+.portrait-carousel .portrait-frame img{object-fit:contain!important;object-position:center!important;background:var(--cream)}
+.portrait-carousel .portrait-frame img{object-fit:cover!important;object-position:center 50%!important;background:transparent}
+.portrait-track .portrait-frame:first-child img{transform:scale(1.38);transform-origin:center center}
+.portrait-carousel .portrait-frame{background:var(--paper)!important}
+.portrait-carousel .portrait-frame img{object-fit:contain!important;object-position:center!important;background:transparent!important;transform:none!important}
+.portrait-track .portrait-frame:first-child img{transform:none!important}
+.hero{grid-template-columns:1fr 1fr;gap:4vw}
+.hero-visual{max-width:600px!important;width:100%!important}
+@media(max-width:850px){.hero{display:block}.hero-visual{max-width:430px!important;margin:4rem auto 0}}
+.portrait-carousel{aspect-ratio:1/1!important;overflow:hidden!important}
+.portrait-track{height:100%!important}
+.portrait-track .portrait-frame:first-child img{object-fit:cover!important;object-position:center 50%!important;transform:none!important}
+.hero-visual{max-width:700px!important;width:100%!important}
+@media(max-width:850px){.hero-visual{width:calc(100% + 14vw)!important;max-width:none!important;margin-left:-7vw;margin-right:-7vw}}

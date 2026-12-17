@@ -38,14 +38,15 @@
     window.addEventListener('resize',()=>{if(window.innerWidth>850) closeMenu();});
   });
   document.querySelectorAll('[data-carousel]').forEach(carousel=>{
+    const track=carousel.querySelector('.portrait-track');
     const slides=[...carousel.querySelectorAll('.portrait-frame')];
     const dots=[...carousel.querySelectorAll('.carousel-dots button')];
-    if(slides.length<2) return;
+    if(!track||slides.length<2) return;
     let current=0;
     let timer;
     const showSlide=index=>{
       current=(index+slides.length)%slides.length;
-      slides.forEach((slide,i)=>slide.classList.toggle('is-active',i===current));
+      track.style.transform=`translateX(-${current*100}%)`;
       dots.forEach((dot,i)=>{
         dot.classList.toggle('is-active',i===current);
         dot.setAttribute('aria-current',i===current?'true':'false');
