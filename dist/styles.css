@@ -36,3 +36,13 @@ body.menu-open .menu-toggle span:nth-child(3){transform:translateY(-5.5px) rotat
 .carousel-dots{position:absolute;z-index:2;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:7px;padding:7px 10px;border-radius:999px;background:rgba(247,242,235,.9)}
 .carousel-dots button{width:7px;height:7px;border:0;border-radius:50%;padding:0;background:rgba(42,23,22,.35);cursor:pointer;transition:transform .2s,background .2s}
 .carousel-dots button.is-active{background:var(--ink);transform:scale(1.35)}
+.writing-links{display:grid;gap:0;margin-top:2.5rem;max-width:560px}
+.writing-card{display:flex;align-items:center;justify-content:space-between;gap:2rem;padding:1.1rem 0;border-top:1px solid var(--line);transition:color .2s,transform .2s}
+.writing-card:last-child{border-bottom:1px solid var(--line)}
+.writing-card:hover{color:var(--orange);transform:translateX(6px)}
+.writing-card span{display:flex;flex-direction:column;gap:.2rem}
+.writing-card small{font-family:var(--mono);font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--orange)}
+.writing-card strong{font-family:var(--serif);font-size:27px;font-weight:500;line-height:1}
+.writing-card em{font-size:14px;font-style:normal;max-width:400px}
+.writing-card>b{font-family:var(--serif);font-size:24px;font-weight:400}
+@media(max-width:850px){.writing-links{margin-top:2rem}.writing-card strong{font-size:24px}.writing-card em{font-size:13px}}
