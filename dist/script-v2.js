@@ -60,3 +60,40 @@
     if(text.toLowerCase().includes('build spaces where women can grow'))element.remove();
   });
 })();
+(function updateInspirellesDescription(){
+  const card=document.querySelector('.inspirelles-card');
+  if(!card)return;
+  const description=card.querySelector('.writing-card-description')||card.querySelector('p:last-of-type');
+  if(!description)return;
+  description.setAttribute('data-en','A Beninese nonprofit organization creating spaces where women can grow, connect and inspire one another.');
+  description.setAttribute('data-fr','Une organisation béninoise à but non lucratif qui crée des espaces où les femmes peuvent grandir, se connecter et s’inspirer.');
+  description.setAttribute('data-es','Una organización beninesa sin ánimo de lucro que crea espacios donde las mujeres pueden crecer, conectarse e inspirarse.');
+  description.setAttribute('data-zh','一个贝宁非营利组织，为女性创造成长、连接与相互启发的空间。');
+  description.textContent=description.getAttribute('data-fr');
+  if(card.tagName!=='A'&&!card.querySelector('a[href*="inspirelles.framer.website"]')){
+    const link=document.createElement('a');
+    link.href='https://inspirelles.framer.website/';
+    link.target='_blank';
+    link.rel='noreferrer';
+    link.className='inspirelles-description-link';
+    description.replaceWith(link);
+    link.appendChild(description);
+  }
+})();
+(function setFullInspirellesDescription(){
+  setTimeout(function(){
+    const card=document.querySelector('.inspirelles-card');
+    if(!card)return;
+    const description=card.querySelector('.writing-card-description')||card.querySelector('p:last-of-type');
+    if(!description)return;
+    const copy={
+      fr:`Inspir’Elles est une organisation béninoise à but non lucratif fondée et dirigée par Gloria SOGBEDJI, UX Designer et chercheuse en expérience utilisateur. Elle œuvre pour l’émancipation, l’épanouissement et l’autonomisation des femmes, en valorisant des parcours féminins inspirants. À travers des conférences, des panels, des ateliers, des rencontres, des sorties culturelles et des activités de réseautage, Inspir’Elles crée des espaces permettant aux femmes de partager leurs expériences, de renforcer leur confiance en elles, de développer leur potentiel et de saisir de nouvelles opportunités. L’organisation soutient également l’entrepreneuriat féminin en offrant aux femmes entrepreneures des espaces d’exposition pour promouvoir leurs produits et services. Elle collabore avec des entreprises, des institutions et des associations pour mener des initiatives à impact social et culturel. Inspir’Elles représente bien plus qu’un projet événementiel : c’est un mouvement de solidarité féminine qui ambitionne de faire de chaque femme inspirée une future source d’inspiration pour les autres.`,
+      en:`Inspir’Elles is a Beninese nonprofit organization founded and led by Gloria SOGBEDJI, a UX Designer and user experience researcher. It works to support women’s empowerment, fulfilment and independence by highlighting inspiring female journeys. Through conferences, panels, workshops, gatherings, cultural outings and networking activities, Inspir’Elles creates spaces where women can share their experiences, build confidence, develop their potential and access new opportunities. The organization also supports women’s entrepreneurship by giving women entrepreneurs spaces to showcase their products and services. It works with companies, institutions and associations on initiatives with social and cultural impact. Inspir’Elles is more than an event project: it is a movement of female solidarity that aims to make every inspired woman a future source of inspiration for others.`,
+      es:`Inspir’Elles es una organización beninesa sin ánimo de lucro fundada y dirigida por Gloria SOGBEDJI, diseñadora UX e investigadora de experiencia de usuario. Trabaja por la emancipación, el desarrollo y la autonomía de las mujeres, poniendo en valor trayectorias femeninas inspiradoras. A través de conferencias, paneles, talleres, encuentros, actividades culturales y espacios de networking, Inspir’Elles permite a las mujeres compartir sus experiencias, fortalecer su confianza, desarrollar su potencial y acceder a nuevas oportunidades. La organización también apoya el emprendimiento femenino ofreciendo espacios para que las emprendedoras presenten sus productos y servicios. Colabora con empresas, instituciones y asociaciones en iniciativas de impacto social y cultural. Inspir’Elles es más que un proyecto de eventos: es un movimiento de solidaridad femenina que aspira a que cada mujer inspirada se convierta en fuente de inspiración para otras.`,
+      zh:`Inspir’Elles 是一个由用户体验设计师和用户体验研究员 Gloria SOGBEDJI 创立并领导的贝宁非营利组织。组织致力于女性的解放、成长与赋能，关注并传播鼓舞人心的女性故事。通过会议、论坛、工作坊、交流活动、文化出行和社交活动，Inspir’Elles 为女性提供分享经历、增强自信、发展潜力和获得新机会的空间。组织也通过提供展示产品和服务的平台支持女性创业者，并与企业、机构和协会合作开展具有社会和文化影响力的项目。Inspir’Elles 不只是一个活动项目，更是一个女性互助团结的平台，希望让每一位受到鼓舞的女性都成为他人的灵感来源。`
+    };
+    Object.keys(copy).forEach(function(language){description.setAttribute('data-'+language,copy[language]);});
+    const language=document.documentElement.lang||'fr';
+    description.textContent=copy[language]||copy.fr;
+  },0);
+})();

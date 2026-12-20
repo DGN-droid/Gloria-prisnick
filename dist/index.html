@@ -117,3 +117,26 @@
 </body>
 </html>
 
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  const card=document.querySelector('.inspirelles-card');
+  const full=`Inspir’Elles est une organisation béninoise à but non lucratif fondée et dirigée par Gloria SOGBEDJI, UX Designer et chercheuse en expérience utilisateur. Elle œuvre pour l’émancipation, l’épanouissement et l’autonomisation des femmes, en valorisant des parcours féminins inspirants. À travers des conférences, des panels, des ateliers, des rencontres, des sorties culturelles et des activités de réseautage, Inspir’Elles crée des espaces permettant aux femmes de partager leurs expériences, de renforcer leur confiance en elles, de développer leur potentiel et de saisir de nouvelles opportunités. L’organisation soutient également l’entrepreneuriat féminin en offrant aux femmes entrepreneures des espaces d’exposition pour promouvoir leurs produits et services. Elle collabore avec des entreprises, des institutions et des associations pour mener des initiatives à impact social et culturel. Inspir’Elles représente bien plus qu’un projet événementiel : c’est un mouvement de solidarité féminine qui ambitionne de faire de chaque femme inspirée une future source d’inspiration pour les autres.`;
+  const old=/organisation béninoise|build spaces where women can grow|espaces où les femmes peuvent grandir/i;
+  let target=[...document.querySelectorAll('p,[data-en]')].find(function(element){return old.test((element.textContent||'')+' '+(element.getAttribute('data-en')||''));});
+  if(!target&&card){target=document.createElement('p');target.className='writing-card-description';card.appendChild(target);}
+  if(!target)return;
+  target.classList.add('inspirelles-description');
+  target.setAttribute('data-fr',full);
+  target.setAttribute('data-en',full);
+  target.textContent=full;
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  document.querySelectorAll('.inspirelles-description').forEach(function(element){
+    const french=(element.getAttribute('data-fr')||'').replace(' à but non lucratif','');
+    element.setAttribute('data-fr',french);
+    if((document.documentElement.lang||'fr')==='fr')element.textContent=french;
+  });
+});
+</script>
