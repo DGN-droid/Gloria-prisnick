@@ -6,8 +6,8 @@
   <meta name="description" content="Gloria Sogbedji is a UX researcher and product designer interested in understanding people and designing meaningful experiences.">
   <title>Gloria Sogbedji — UX Researcher & Product Designer</title>
   <link rel="stylesheet" href="styles.css">
-  <script defer src="script.js"></script>
-</head>
+  <script defer src="script-v2.js"></script>
+<link rel="stylesheet" href="theme.css"></head>
 <body>
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Gloria Sogbedji home"><span>GLORIA</span><span>SOGBEDJI</span></a>
@@ -16,16 +16,16 @@
       <a href="#about" data-en="About" data-fr="À propos">About</a>
       <a href="#contact" data-en="Contact" data-fr="Contact">Contact</a>
     </nav>
-    <div class="header-actions">
-      <button class="language-toggle" type="button" data-lang-toggle aria-label="Switch to French"><span>EN</span><i></i><span>FR</span></button>
-      <a class="button button-dark button-small" href="gloria-sogbedji-cv.pdf" download data-en="Download CV" data-fr="Télécharger le CV">Download CV</a>
+    <div class="header-actions"><button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme" aria-pressed="false"><span class="theme-toggle-sun" aria-hidden="true">☼</span><span class="theme-toggle-moon" aria-hidden="true">◐</span></button>
+      <div class="language-picker" data-language-picker><button class="language-trigger" type="button" data-lang-toggle aria-label="Choose language" aria-haspopup="true" aria-expanded="false"><span class="language-current" data-current-language>EN</span><span class="language-chevron" aria-hidden="true">⌄</span></button><div class="language-menu" role="menu"><button class="language-option is-active" type="button" data-set-lang="en" role="menuitem"><span>English</span><b>EN</b></button><button class="language-option" type="button" data-set-lang="fr" role="menuitem"><span>Français</span><b>FR</b></button><button class="language-option" type="button" data-set-lang="es" role="menuitem"><span>Español</span><b>ES</b></button><button class="language-option" type="button" data-set-lang="zh" role="menuitem"><span>中文</span><b>中</b></button></div></div>
+      <a class="button button-dark button-small" href="gloria-sogbedji-cv-en.pdf" download data-cv-link data-en="Download CV" data-fr="Télécharger le CV">Download CV</a>
     </div>
   </header>
 
   <main>
     <section class="hero" id="top">
       <div class="hero-copy">
-        <h1><span data-en="Design begins" data-fr="Le design commence">Design begins</span><em data-en="with people." data-fr="par les gens.">with people.</em></h1>
+        <h1><span data-en="Design begins" data-fr="Le design commence">Design begins</span><em data-en="with users." data-fr="par les utilisateurs.">with users.</em></h1>
         <p class="hero-intro" data-en="I investigate what people need, make sense of complexity and shape digital experiences that feel useful, considered and human." data-fr="J’explore les besoins des personnes, je rends la complexité lisible et je conçois des expériences numériques utiles, justes et humaines.">I investigate what people need, make sense of complexity and shape digital experiences that feel useful, considered and human.</p>
         <div class="hero-links">
           <a class="button button-orange" href="#work" data-en="Explore selected work" data-fr="Découvrir mes projets">Explore selected work</a>
@@ -57,8 +57,8 @@
           <div class="project-image"><img src="images/IMG7.webp" loading="lazy" decoding="async" alt="Market vendor and an ANaGeM platform login screen"><span class="project-arrow">↗</span></div>
           <div class="project-meta"><div><h3>ANaGeM</h3><p data-en="UX audit / Experience improvement" data-fr="Audit UX / Amélioration de l'expérience">UX audit / Experience improvement</p></div></div>
         </a>
-        <a class="project-card" href="go-medical.html">
-          <div class="project-image"><img src="images/IMG5.webp" loading="lazy" decoding="async" alt="People gathered for an African design event"><span class="project-arrow">↗</span></div>
+        <a class="project-card project-card-medical" href="go-medical.html">
+          <div class="project-image"><img src="images/IMG5.webp" loading="lazy" decoding="async" alt="Go Medical logo"><span class="project-arrow">↗</span></div>
           <div class="project-meta"><div><h3>Go Medical</h3><p data-en="User flows / Collaborative workshop" data-fr="Parcours utilisateurs / Atelier collaboratif">User flows / Collaborative workshop</p></div></div>
         </a>
       </div>
@@ -91,7 +91,10 @@
     <section class="connect section-dark" id="contact">
       <h2 data-en="Have a question worth exploring?" data-fr="Une question qui mérite d’être explorée ?">Have a question worth exploring?</h2>
       <p data-en="I’m open to thoughtful collaborations, junior product design opportunities and conversations about making digital experiences more useful." data-fr="Je suis ouverte aux collaborations réfléchies, aux opportunités en product design junior et aux conversations autour d’expériences numériques plus utiles.">I’m open to thoughtful collaborations, junior product design opportunities and conversations about making digital experiences more useful.</p>
-      <form class="contact-form" id="contact-form">
+        <div class="contact-links" aria-label="Contact details">
+          <a class="contact-link" href="mailto:gloriaannick868@gmail.com"><span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 5.5h17v13h-17z"/><path d="m4 7 8 6 8-6"/></svg></span><span><small data-en="Email" data-fr="Email">Email</small><strong>gloriaannick868@gmail.com</strong></span></a>
+          <a class="contact-link" href="https://www.linkedin.com/in/gloria-sogbedji?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer"><span class="contact-icon contact-icon-linkedin" aria-label="LinkedIn"><svg viewBox="0 0 24 24" focusable="false"><rect x="2" y="2" width="20" height="20" rx="3"/><path fill="#fff" d="M7 9.2h2.7v8.1H7V9.2Zm1.35-3.8a1.55 1.55 0 1 1 0 3.1 1.55 1.55 0 0 1 0-3.1ZM11.2 9.2h2.6v1.1h.04c.36-.68 1.23-1.4 2.54-1.4 2.72 0 3.22 1.79 3.22 4.12v4.28h-2.7v-3.8c0-.91-.02-2.08-1.27-2.08s-1.47.99-1.47 2.01v3.87h-2.7V9.2Z"/></svg></span><span><small data-en="LinkedIn profile" data-fr="Profil LinkedIn">LinkedIn profile</small><strong>Gloria Sogbedji</strong></span></a>
+        </div>      <form class="contact-form" id="contact-form">
         <label><span data-en="Your name" data-fr="Votre nom">Your name</span><input type="text" name="name" autocomplete="name" required></label>
         <label><span data-en="Your email" data-fr="Votre email">Your email</span><input type="email" name="email" autocomplete="email" required></label>
         <label class="message-field"><span data-en="Your message" data-fr="Votre message">Your message</span><textarea name="message" rows="4" required></textarea></label>
@@ -101,16 +104,16 @@
     </section>
 
     <section class="between section" id="between">
-      <div class="between-copy"><h2 data-en="Beyond the brief, there is always another story." data-fr="Au-delà du brief, il y a toujours une autre histoire.">Beyond the brief, there is always another story.</h2><p class="between-intro" data-en="Beyond design, I write to understand, question and share." data-fr="Au-delà du design, j’écris pour comprendre, questionner et partager.">Beyond design, I write to understand, question and share.</p></div>
-      <div class="between-art"><span class="circle-word">read<br>slowly</span></div>
+      <div class="between-copy"><h2 data-en="Beyond the brief, there is always another story." data-fr="Au-delà du brief, il y a toujours une autre histoire.">Beyond the brief, there is always another story.</h2><p class="between-intro" data-en="Beyond design, I also build spaces where women can grow, connect and inspire one another." data-fr="Au-delà du design, je crée aussi des espaces où les femmes peuvent grandir, se connecter et s’inspirer.">Beyond design, I also build spaces where women can grow, connect and inspire one another.</p></div>
       <div class="writing-links">
         <a class="writing-card" href="https://substack.com/@prisnick?utm_source=user-menu" target="_blank" rel="noopener noreferrer"><span><small data-en="My notes" data-fr="Mes notes">My notes</small><strong>Substack</strong><em data-en="Personal texts, reflections and ideas." data-fr="Textes personnels, réflexions et idées.">Personal texts, reflections and ideas.</em></span></a>
         <a class="writing-card" href="https://vispleinement.medium.com/" target="_blank" rel="noopener noreferrer"><span><small>Vis pleinement</small><strong>Medium</strong><em data-en="Articles about reflection, growth and the way we look at life." data-fr="Des articles autour de la réflexion, du développement et du regard sur la vie.">Articles about reflection, growth and the way we look at life.</em></span></a>
+        <a class="writing-card inspirelles-card" href="https://inspirelles.framer.website/" target="_blank" rel="noopener noreferrer"><span class="inspirelles-brand"><img src="images/IMG13.webp" loading="lazy" decoding="async" alt="Logo Inspir’Elles"><strong>Inspir’Elles</strong></span><span class="inspirelles-copy"><small data-en="Founded by Gloria Sogbedji" data-fr="Fondée par Gloria Sogbedji">Founded by Gloria Sogbedji</small><em data-en="A Beninese nonprofit creating spaces for women to grow, connect and inspire one another." data-fr="Une organisation béninoise à but non lucratif qui crée des espaces où les femmes peuvent grandir, se connecter et s’inspirer.">A Beninese nonprofit creating spaces for women to grow, connect and inspire one another.</em></span><span class="writing-arrow" aria-hidden="true">↗</span></a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer"><a class="brand" href="#top"><span>GLORIA</span><span>SOGBEDJI</span></a><div><a href="#work" data-en="Work" data-fr="Projets">Work</a><a href="#about" data-en="About" data-fr="À propos">About</a><a href="#contact">Contact</a></div><span>© 2026 / Made with attention</span></footer>
+  <footer class="site-footer"><a class="brand" href="#top"><span>GLORIA</span><span>SOGBEDJI</span></a><div><a href="#work" data-en="Work" data-fr="Projets">Work</a><a href="#about" data-en="About" data-fr="À propos">About</a><a href="#contact" data-en="Contact" data-fr="Contact">Contact</a></div><span>© 2026 / Made with attention</span></footer>
 </body>
 </html>
 

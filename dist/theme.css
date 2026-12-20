@@ -1,0 +1,33 @@
+[data-theme="dark"] .section-dark,
+[data-theme="dark"] .case-page .case-hero{color:var(--ink)}
+[data-theme="dark"] .contact-link{color:var(--ink);border-color:rgba(247,242,235,.32)}
+[data-theme="dark"] .contact-link small{color:rgba(247,242,235,.68)}
+[data-theme="dark"] .contact-form input,
+[data-theme="dark"] .contact-form textarea{color:var(--ink);border-color:rgba(247,242,235,.45)}
+[data-theme="dark"] .language-menu{background:var(--ink);color:var(--paper)}
+[data-theme="dark"] .language-option{color:var(--paper)}
+[data-theme="dark"] .language-option:hover,
+[data-theme="dark"] .language-option.is-active{color:#241315}
+[data-theme="dark"] .quote-card-orange,
+[data-theme="dark"] .quote-card-pink{color:#241315}
+[data-theme="dark"] .quote-card-orange .quote-mark,
+[data-theme="dark"] .quote-card-pink .quote-mark{color:#241315}
+
+.project-card-medical .project-image{background:#fff}.project-card-medical .project-image img{object-fit:contain;filter:none}
+.contact-icon-linkedin{background:#0a66c2;color:#fff}.contact-icon-linkedin svg{fill:#fff;stroke:none;width:22px;height:22px}.inspirelles-card{grid-column:1 / -1;display:grid;grid-template-columns:minmax(190px,.55fr) 1fr auto;align-items:center;gap:2rem;padding:1.25rem 0}.inspirelles-brand{display:flex;align-items:center;gap:1rem}.inspirelles-brand img{width:54px;height:54px;object-fit:contain;flex:0 0 54px}.inspirelles-brand strong{font-family:var(--serif);font-size:clamp(1.8rem,3vw,2.7rem);font-weight:500}.inspirelles-copy{display:flex;flex-direction:column;gap:.35rem}.inspirelles-copy small{font-family:var(--mono);font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--brown)}.inspirelles-copy em{font-style:normal;max-width:610px;font-size:15px}.writing-arrow{font-family:var(--serif);font-size:25px;color:var(--orange)}[data-theme="dark"] .inspirelles-copy small{color:var(--ink)}@media(max-width:650px){.inspirelles-card{grid-template-columns:1fr;gap:.85rem}.inspirelles-brand img{width:48px;height:48px;flex-basis:48px}.writing-arrow{justify-self:end}}
+.inspirelles-brand img{width:112px;height:112px;object-fit:contain;background:transparent;border-radius:0;padding:0}
+.contact-icon-linkedin{background:transparent!important;color:inherit!important}
+.contact-icon-linkedin svg{display:none!important}
+.contact-icon-linkedin::before{content:"";display:block;width:100%;height:100%;background:url("../images/IMG14.png") center/contain no-repeat}
+.contact-link[href^="mailto:"] .contact-icon,
+a[href^="mailto:"] .contact-icon{background:transparent!important;color:inherit!important}
+.contact-link[href^="mailto:"] .contact-icon svg,
+a[href^="mailto:"] .contact-icon svg{display:none!important}
+.contact-link[href^="mailto:"] .contact-icon::before,
+a[href^="mailto:"] .contact-icon::before{content:"";display:block;width:100%;height:100%;background:url("../images/IMG15.png") center/contain no-repeat}
+header .desktop-cv-link{display:inline-flex}
+.mobile-cv-link{display:none!important}
+@media (max-width:760px){
+  header .desktop-cv-link{display:none!important}
+  .mobile-cv-link{display:flex!important;width:100%;justify-content:center;margin-top:1rem}
+}
