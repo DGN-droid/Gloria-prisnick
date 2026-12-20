@@ -54,3 +54,9 @@
     link.setAttribute('download','Gloria-Sogbedji-CV.pdf');
   });
 })();
+(function removeInspirellesDescription(){
+  document.querySelectorAll('[data-en]').forEach(function(element){
+    const text=element.getAttribute('data-en')||'';
+    if(text.toLowerCase().includes('build spaces where women can grow'))element.remove();
+  });
+})();
