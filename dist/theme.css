@@ -31,3 +31,5 @@ header .desktop-cv-link{display:inline-flex}
   header .desktop-cv-link{display:none!important}
   .mobile-cv-link{display:flex!important;width:100%;justify-content:center;margin-top:1rem}
 }
+body{font-variant-emoji:text}
+[class*="arrow"],[class*="Arrow"],[aria-label*="arrow"],[aria-label*="Arrow"]{font-variant-emoji:text!important;font-family:Arial,sans-serif!important}

@@ -97,3 +97,13 @@
     description.textContent=copy[language]||copy.fr;
   },0);
 })();
+(function keepArrowsAsText(){
+  setTimeout(function(){
+    document.querySelectorAll('*').forEach(function(element){
+      if(element.children.length||!/[←-⇿➔]/.test(element.textContent||''))return;
+      element.textContent=element.textContent.replace(/\uFE0F/g,'');
+      element.style.fontVariantEmoji='text';
+      element.style.fontFamily='Arial, sans-serif';
+    });
+  },0);
+})();
