@@ -107,3 +107,31 @@
     });
   },0);
 })();
+(function replaceArrowGlyphs(){
+  setTimeout(function(){
+    const arrowPattern=/[\u2190\u2191\u2192\u2193\u2194\u2197\u2198\u2199\u2196\u2794]/g;
+    const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+    const nodes=[];
+    while(walker.nextNode())nodes.push(walker.currentNode);
+    nodes.forEach(function(node){
+      if(!node.parentElement||node.parentElement.closest('script,style,noscript,svg')||!arrowPattern.test(node.nodeValue||'')){arrowPattern.lastIndex=0;return;}
+      arrowPattern.lastIndex=0;
+      const value=node.nodeValue;
+      const fragment=document.createDocumentFragment();
+      let cursor=0;
+      let match;
+      while((match=arrowPattern.exec(value))){
+        if(match.index>cursor)fragment.appendChild(document.createTextNode(value.slice(cursor,match.index)));
+        const arrow=document.createElement('span');
+        arrow.className='ui-arrow';
+        arrow.dataset.arrow=match[0];
+        arrow.setAttribute('aria-hidden','true');
+        fragment.appendChild(arrow);
+        cursor=match.index+match[0].length;
+      }
+      if(cursor<value.length)fragment.appendChild(document.createTextNode(value.slice(cursor)));
+      node.parentNode.replaceChild(fragment,node);
+      arrowPattern.lastIndex=0;
+    });
+  },0);
+})();

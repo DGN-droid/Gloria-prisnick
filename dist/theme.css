@@ -33,3 +33,11 @@ header .desktop-cv-link{display:inline-flex}
 }
 body{font-variant-emoji:text}
 [class*="arrow"],[class*="Arrow"],[aria-label*="arrow"],[aria-label*="Arrow"]{font-variant-emoji:text!important;font-family:Arial,sans-serif!important}
+.ui-arrow{display:inline-block;position:relative;width:.78em;height:.78em;margin-left:.08em;vertical-align:-.08em;font-family:Arial,sans-serif!important;font-variant-emoji:text!important;transform-origin:center}
+.ui-arrow::before{content:"";position:absolute;left:0;top:50%;width:72%;border-top:1.5px solid currentColor;transform:translateY(-50%)}
+.ui-arrow::after{content:"";position:absolute;right:0;top:50%;width:34%;height:34%;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;transform:translateY(-50%) rotate(45deg)}
+.ui-arrow[data-arrow="↗"]{transform:rotate(-45deg)}
+.ui-arrow[data-arrow="↘"]{transform:rotate(45deg)}
+.ui-arrow[data-arrow="←"],.ui-arrow[data-arrow="↔"]{transform:rotate(180deg)}
+.ui-arrow[data-arrow="↑"]{transform:rotate(-90deg)}
+.ui-arrow[data-arrow="↓"]{transform:rotate(90deg)}
